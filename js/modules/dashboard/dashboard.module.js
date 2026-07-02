@@ -7,6 +7,7 @@
  */
 import { el } from '../../core/dom.js';
 import { formatCOP, currentMonthKey } from '../../core/format.js';
+import { THEME } from '../../core/theme.js';
 import { AccountsStore } from '../accounts/accounts.store.js';
 import { TransactionsStore } from '../transactions/transactions.store.js';
 import { BudgetsStore } from '../budgets/budgets.store.js';
@@ -28,7 +29,7 @@ function ringSVG(pct, color){
   const offset = c - (Math.min(p, 100) / 100) * c;
   return `
     <svg width="130" height="130" viewBox="0 0 130 130">
-      <circle cx="65" cy="65" r="${r}" fill="none" stroke="#E4EEE7" stroke-width="12"/>
+      <circle cx="65" cy="65" r="${r}" fill="none" stroke="#1B2540" stroke-width="12"/>
       <circle cx="65" cy="65" r="${r}" fill="none" stroke="${color}" stroke-width="12"
         stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${offset}"
         transform="rotate(-90 65 65)" style="transition:stroke-dashoffset .4s ease"/>
@@ -49,7 +50,7 @@ export default {
     const budgetTotal = progress.reduce((s, b) => s + b.amount, 0);
     const spentTotal = progress.reduce((s, b) => s + b.spent, 0);
     const pct = budgetTotal > 0 ? Math.min(100, Math.round(spentTotal / budgetTotal * 100)) : null;
-    const ringColor = pct === null ? '#2F6F4F' : pct >= 100 ? '#C1502E' : pct >= 80 ? '#B08D2B' : '#2F6F4F';
+    const ringColor = pct === null ? THEME.mint : pct >= 100 ? THEME.coral : pct >= 80 ? THEME.amber : THEME.mint;
 
     const accounts = AccountsStore.all();
     const recent = TransactionsStore.all().slice(0, 5);
@@ -87,17 +88,23 @@ export default {
     setTimeout(() => {
       charts.flow = new Chart(node.querySelector('#chart-flow'), {
         type: 'bar',
-        data: { labels: ['Ingresos', 'Gastos'], datasets: [{ data: [income, expense], backgroundColor: ['#2F6F4F', '#C1502E'], borderRadius: 8 }] },
-        options: { plugins: { legend: { display: false } }, scales: { y: { ticks: { callback: v => formatCOP(v) } } } }
+        data: { labels: ['Ingresos', 'Gastos'], datasets: [{ data: [income, expense], backgroundColor: [THEME.mint, THEME.coral], borderRadius: 8 }] },
+        options: {
+          plugins: { legend: { display: false } },
+          scales: {
+            y: { ticks: { color: THEME.textSoft, callback: v => formatCOP(v) }, grid: { color: THEME.border } },
+            x: { ticks: { color: THEME.textSoft }, grid: { display: false } }
+          }
+        }
       });
       if(catEntries.length){
         charts.cat = new Chart(node.querySelector('#chart-cat'), {
           type: 'doughnut',
           data: {
             labels: catEntries.map(e => e[0]),
-            datasets: [{ data: catEntries.map(e => e[1]), backgroundColor: ['#2F6F4F', '#C1502E', '#B08D2B', '#4A5C52', '#7FA88F', '#D98A6A', '#8FA097', '#DDBB55'] }]
+            datasets: [{ data: catEntries.map(e => e[1]), backgroundColor: THEME.chartPalette, borderColor: THEME.bgElevated, borderWidth: 2 }]
           },
-          options: { plugins: { legend: { position: 'bottom', labels: { boxWidth: 10, font: { size: 11 } } } } }
+          options: { plugins: { legend: { position: 'bottom', labels: { color: THEME.textSoft, boxWidth: 10, font: { size: 11 } } } } }
         });
       }
     }, 0);

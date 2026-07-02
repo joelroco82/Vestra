@@ -8,23 +8,25 @@ import { formatCOP } from '../../core/format.js';
 import { ACCOUNT_TYPES } from './accounts.constants.js';
 
 export function accountChip(account){
+  const color = ACCOUNT_TYPES[account.type]?.color || '#00D9A3';
   return `
     <div class="account-chip">
-      <div class="acc-name">${ACCOUNT_TYPES[account.type]?.icon || ''} ${account.name}</div>
+      <div class="acc-name"><span style="color:${color};">${ACCOUNT_TYPES[account.type]?.icon || ''}</span> ${account.name}</div>
       <div class="acc-balance money">${formatCOP(account.balance)}</div>
     </div>`;
 }
 
 export function accountListRow(account){
+  const color = ACCOUNT_TYPES[account.type]?.color || '#00D9A3';
   return `
     <div class="list-row">
-      <div class="row-icon">${ACCOUNT_TYPES[account.type]?.icon || '▤'}</div>
+      <div class="row-icon" style="background:${color}26;color:${color};">${ACCOUNT_TYPES[account.type]?.icon || '▤'}</div>
       <div class="row-main">
         <div class="row-title">${account.name}</div>
         <div class="row-sub">${ACCOUNT_TYPES[account.type]?.label || ''}</div>
       </div>
       <div class="row-amount money">${formatCOP(account.balance)}</div>
-      <button class="icon-btn del-acc" data-id="${account.id}" style="color:var(--clay);margin-left:6px;">✕</button>
+      <button class="icon-btn del-acc" data-id="${account.id}" style="color:var(--coral);margin-left:6px;">✕</button>
     </div>`;
 }
 

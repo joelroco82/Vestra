@@ -1,32 +1,33 @@
 /* lock.css — pantalla de bloqueo (módulo de seguridad). */
-/* ---------- LOCK SCREEN ---------- */
 .lock-screen{
-  position:fixed; inset:0; background:var(--ink);
+  position:fixed; inset:0; background:var(--bg);
   display:flex; align-items:center; justify-content:center;
   padding:24px; z-index:50;
 }
-.lock-card{ width:100%; max-width:360px; text-align:center; color:#F5F7F3; }
+.lock-card{ width:100%; max-width:360px; text-align:center; color:var(--text); }
 .lock-mark{
-  font-family:var(--font-display); font-size:34px; font-weight:600;
-  width:64px; height:64px; margin:0 auto 18px; border-radius:50%;
-  background:var(--jade); color:#F5F7F3;
+  font-family:var(--font-display); font-size:30px; font-weight:700;
+  width:64px; height:64px; margin:0 auto 18px; border-radius:20px;
+  background:var(--gradient-primary); color:#0B1220;
   display:flex; align-items:center; justify-content:center;
+  box-shadow:0 8px 24px rgba(0,217,163,.25);
 }
 .lock-title{ font-family:var(--font-display); font-size:24px; margin:0 0 4px; font-weight:600;}
-.lock-sub{ color:#B7C4BC; font-size:14px; margin:0 0 28px;}
+.lock-sub{ color:var(--text-soft); font-size:14px; margin:0 0 28px;}
 .pin-dots{ display:flex; justify-content:center; gap:14px; margin-bottom:32px;}
 .pin-dots .dot{
-  width:14px; height:14px; border-radius:50%; border:2px solid #5C6D64; display:inline-block;
+  width:14px; height:14px; border-radius:50%; border:2px solid var(--border); display:inline-block;
   transition:all .15s ease;
 }
-.pin-dots .dot.filled{ background:var(--jade); border-color:var(--jade); }
-.pin-dots .dot.error{ background:var(--clay); border-color:var(--clay); }
+.pin-dots .dot.filled{ background:var(--mint); border-color:var(--mint); }
+.pin-dots .dot.error{ background:var(--coral); border-color:var(--coral); }
 .pin-pad{ display:grid; grid-template-columns:repeat(3,1fr); gap:14px; max-width:280px; margin:0 auto;}
 .pin-pad button{
-  aspect-ratio:1; border-radius:50%; background:#1D3329; color:#F5F7F3;
+  aspect-ratio:1; border-radius:50%; background:var(--bg-elevated); color:var(--text);
   font-family:var(--font-mono); font-size:20px; font-weight:600;
   display:flex; align-items:center; justify-content:center;
+  border:1px solid var(--border);
 }
-.pin-pad button:active{ background:var(--jade); }
-.pin-pad button.ghost{ background:none; color:#8FA097; font-family:var(--font-body); font-size:12px; }
-.lock-error{ color:var(--clay); font-size:13px; height:18px; margin-top:20px; }
+.pin-pad button:active{ background:var(--mint); color:#0B1220; border-color:var(--mint); }
+.pin-pad button.ghost{ background:none; border:none; color:var(--text-soft); font-family:var(--font-body); font-size:12px; }
+.lock-error{ color:var(--coral); font-size:13px; height:18px; margin-top:20px; }

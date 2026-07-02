@@ -1,109 +1,109 @@
 /* components.css — piezas reutilizables por los módulos: cards, listas, formularios, botones. */
-/* ---------- SHARED COMPONENTS ---------- */
 .section-title{
-  font-family:var(--font-display); font-size:15px; font-weight:600; color:var(--ink);
+  font-family:var(--font-display); font-size:15px; font-weight:600; color:var(--text);
   margin:22px 0 10px; display:flex; align-items:center; justify-content:space-between;
 }
 .card{
-  background:var(--paper-card); border-radius:var(--radius); padding:16px;
-  border:1px solid var(--line);
+  background:var(--bg-elevated); border-radius:var(--radius); padding:16px;
+  border:1px solid var(--border);
 }
 .money{ font-family:var(--font-mono); font-variant-numeric:tabular-nums; }
-.muted{ color:var(--ink-soft); }
+.muted{ color:var(--text-soft); }
 
 /* Health ring (signature element) */
 .ring-wrap{ display:flex; flex-direction:column; align-items:center; padding:6px 0 4px; }
-.ring-total{ font-family:var(--font-display); font-size:30px; font-weight:600; margin-top:10px;}
-.ring-label{ color:var(--ink-soft); font-size:12px; letter-spacing:.03em; text-transform:uppercase; }
+.ring-total{ font-family:var(--font-display); font-size:30px; font-weight:700; margin-top:10px; color:var(--text);}
+.ring-label{ color:var(--text-soft); font-size:12px; letter-spacing:.03em; text-transform:uppercase; }
 
 .accounts-scroll{ display:flex; gap:10px; overflow-x:auto; padding-bottom:4px; margin:0 -16px; padding-left:16px; padding-right:16px;}
 .account-chip{
-  min-width:150px; background:var(--paper-card); border:1px solid var(--line); border-radius:var(--radius-sm);
+  min-width:150px; background:var(--bg-elevated); border:1px solid var(--border); border-radius:var(--radius-sm);
   padding:12px 14px; flex-shrink:0;
 }
-.account-chip .acc-name{ font-size:12px; color:var(--ink-soft); margin-bottom:6px;}
-.account-chip .acc-balance{ font-family:var(--font-mono); font-size:16px; font-weight:600;}
+.account-chip .acc-name{ font-size:12px; color:var(--text-soft); margin-bottom:6px;}
+.account-chip .acc-balance{ font-family:var(--font-mono); font-size:16px; font-weight:600; color:var(--text);}
 
 .list-row{
-  display:flex; align-items:center; gap:12px; padding:12px 0; border-bottom:1px solid var(--line);
+  display:flex; align-items:center; gap:12px; padding:12px 0; border-bottom:1px solid var(--border);
 }
 .list-row:last-child{ border-bottom:none; }
 .row-icon{
   width:38px; height:38px; border-radius:10px; display:flex; align-items:center; justify-content:center;
-  background:var(--jade-soft); color:var(--jade); flex-shrink:0; font-size:16px;
+  background:var(--mint-soft); color:var(--mint); flex-shrink:0; font-size:16px;
 }
-.row-icon.expense{ background:var(--clay-soft); color:var(--clay); }
-.row-icon.transfer{ background:var(--brass-soft); color:var(--brass); }
+.row-icon.expense{ background:var(--coral-soft); color:var(--coral); }
+.row-icon.transfer{ background:var(--purple-soft); color:var(--purple); }
 .row-main{ flex:1; min-width:0; }
-.row-title{ font-size:14px; font-weight:500; }
-.row-sub{ font-size:12px; color:var(--ink-soft); }
-.row-amount{ font-family:var(--font-mono); font-weight:600; font-size:14px; white-space:nowrap;}
-.row-amount.pos{ color:var(--jade); }
-.row-amount.neg{ color:var(--clay); }
+.row-title{ font-size:14px; font-weight:500; color:var(--text); }
+.row-sub{ font-size:12px; color:var(--text-soft); }
+.row-amount{ font-family:var(--font-mono); font-weight:600; font-size:14px; white-space:nowrap; color:var(--text);}
+.row-amount.pos{ color:var(--mint); }
+.row-amount.neg{ color:var(--coral); }
 
-.empty{ text-align:center; padding:40px 20px; color:var(--ink-soft); }
-.empty .empty-mark{ font-family:var(--font-display); font-size:32px; color:var(--line); margin-bottom:8px;}
+.empty{ text-align:center; padding:40px 20px; color:var(--text-soft); }
+.empty .empty-mark{ font-family:var(--font-display); font-size:32px; color:var(--border); margin-bottom:8px;}
 
 /* Budget bars */
 .budget-item{ margin-bottom:16px; }
-.budget-head{ display:flex; justify-content:space-between; font-size:13px; margin-bottom:6px; }
-.budget-track{ height:8px; background:var(--jade-soft); border-radius:6px; overflow:hidden; }
-.budget-fill{ height:100%; background:var(--jade); border-radius:6px; transition:width .3s ease; }
-.budget-fill.over{ background:var(--clay); }
-.budget-fill.warn{ background:var(--brass); }
+.budget-head{ display:flex; justify-content:space-between; font-size:13px; margin-bottom:6px; color:var(--text);}
+.budget-track{ height:8px; background:var(--bg-elevated-2); border-radius:6px; overflow:hidden; }
+.budget-fill{ height:100%; background:var(--mint); border-radius:6px; transition:width .3s ease; }
+.budget-fill.over{ background:var(--coral); }
+.budget-fill.warn{ background:var(--amber); }
 
 /* Forms */
 .form-group{ margin-bottom:14px; }
-.form-group label{ display:block; font-size:12px; color:var(--ink-soft); margin-bottom:6px; font-weight:500; }
+.form-group label{ display:block; font-size:12px; color:var(--text-soft); margin-bottom:6px; font-weight:500; }
 .form-group input, .form-group select, .form-group textarea{
-  width:100%; padding:12px 14px; border-radius:var(--radius-sm); border:1px solid var(--line);
-  background:var(--paper-card); font-family:var(--font-body); font-size:14px; color:var(--ink);
+  width:100%; padding:12px 14px; border-radius:var(--radius-sm); border:1px solid var(--border);
+  background:var(--bg-elevated-2); font-family:var(--font-body); font-size:14px; color:var(--text);
 }
-.form-group input:focus, .form-group select:focus{ outline:2px solid var(--jade); outline-offset:1px; }
+.form-group input::placeholder{ color:var(--text-soft); opacity:.7; }
+.form-group input:focus, .form-group select:focus{ outline:2px solid var(--mint); outline-offset:1px; }
 .btn{
-  width:100%; padding:14px; border-radius:var(--radius-sm); background:var(--jade); color:#fff;
-  font-weight:600; font-size:14px; text-align:center;
+  width:100%; padding:14px; border-radius:var(--radius-sm); background:var(--gradient-primary); color:#0B1220;
+  font-weight:700; font-size:14px; text-align:center;
 }
 .btn:active{ opacity:.85; }
-.btn.secondary{ background:var(--paper-card); color:var(--ink); border:1px solid var(--line); }
-.btn.danger{ background:var(--clay); }
+.btn.secondary{ background:var(--bg-elevated-2); color:var(--text); border:1px solid var(--border); font-weight:600;}
+.btn.danger{ background:var(--coral); color:#fff; }
 .type-toggle{ display:flex; gap:8px; margin-bottom:16px; }
 .type-toggle button{
-  flex:1; padding:10px; border-radius:var(--radius-sm); border:1px solid var(--line);
-  background:var(--paper-card); font-size:13px; font-weight:600; color:var(--ink-soft);
+  flex:1; padding:10px; border-radius:var(--radius-sm); border:1px solid var(--border);
+  background:var(--bg-elevated-2); font-size:13px; font-weight:600; color:var(--text-soft);
 }
-.type-toggle button.active{ background:var(--jade); color:#fff; border-color:var(--jade); }
-.type-toggle button.active.expense{ background:var(--clay); border-color:var(--clay); }
-.type-toggle button.active.transfer{ background:var(--brass); border-color:var(--brass); }
+.type-toggle button.active{ background:var(--mint); color:#0B1220; border-color:var(--mint); }
+.type-toggle button.active.expense{ background:var(--coral); color:#fff; border-color:var(--coral); }
+.type-toggle button.active.transfer{ background:var(--purple); color:#fff; border-color:var(--purple); }
 
-.chart-card{ background:var(--paper-card); border-radius:var(--radius); padding:16px; border:1px solid var(--line); margin-bottom:16px;}
+.chart-card{ background:var(--bg-elevated); border-radius:var(--radius); padding:16px; border:1px solid var(--border); margin-bottom:16px;}
 .chart-card canvas{ max-height:220px; }
 
 .add-menu{ display:flex; flex-direction:column; gap:10px; }
 .add-menu button{
-  display:flex; align-items:center; gap:12px; background:var(--paper-card); border:1px solid var(--line);
-  border-radius:var(--radius); padding:16px; font-size:14px; font-weight:600; color:var(--ink); text-align:left;
+  display:flex; align-items:center; gap:12px; background:var(--bg-elevated); border:1px solid var(--border);
+  border-radius:var(--radius); padding:16px; font-size:14px; font-weight:600; color:var(--text); text-align:left;
 }
 .add-menu .row-icon{ margin:0; }
 
 .toast{
   position:fixed; bottom:90px; left:50%; transform:translateX(-50%) translateY(20px);
-  background:var(--ink); color:#F5F7F3; padding:10px 18px; border-radius:20px; font-size:13px;
+  background:var(--bg-elevated-2); border:1px solid var(--border); color:var(--text); padding:10px 18px; border-radius:20px; font-size:13px;
   opacity:0; pointer-events:none; transition:all .25s ease; z-index:60; white-space:nowrap;
 }
 .toast.show{ opacity:1; transform:translateX(-50%) translateY(0); }
 
 .header-back{ display:flex; align-items:center; gap:10px; margin-bottom:16px; }
-.header-back button{ font-size:18px; color:var(--ink-soft); }
-.header-back h2{ font-family:var(--font-display); font-size:19px; font-weight:600; margin:0; }
+.header-back button{ font-size:18px; color:var(--text-soft); }
+.header-back h2{ font-family:var(--font-display); font-size:19px; font-weight:600; margin:0; color:var(--text);}
 
 /* Metas y ahorros (goals module) */
 .goal-card{ margin-bottom:12px; }
 .goal-head{ display:flex; align-items:center; gap:12px; margin-bottom:10px; }
 .goal-info{ flex:1; min-width:0; }
-.goal-name{ font-size:14px; font-weight:600; }
-.goal-sub{ font-size:12px; color:var(--ink-soft); margin-top:2px; }
-.goal-pct{ font-family:var(--font-mono); font-weight:600; font-size:14px; color:var(--jade); }
-.goal-meta{ font-size:12px; color:var(--ink-soft); margin-top:8px; }
+.goal-name{ font-size:14px; font-weight:600; color:var(--text);}
+.goal-sub{ font-size:12px; color:var(--text-soft); margin-top:2px; }
+.goal-pct{ font-family:var(--font-mono); font-weight:700; font-size:14px; color:var(--mint); }
+.goal-meta{ font-size:12px; color:var(--text-soft); margin-top:8px; }
 .goal-actions{ display:flex; align-items:center; gap:8px; margin-top:12px; }
 .goal-actions .btn{ flex:1; }

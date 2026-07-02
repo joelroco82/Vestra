@@ -45,7 +45,7 @@ export function goalCard(goal){
       ${metaParts.length ? `<div class="goal-meta">${metaParts.join(' · ')}</div>` : ''}
       <div class="goal-actions">
         <button class="btn secondary goal-contribute-btn" data-id="${goal.id}">+ Aportar</button>
-        <button class="icon-btn del-goal" data-id="${goal.id}" style="color:var(--clay);">✕</button>
+        <button class="icon-btn del-goal" data-id="${goal.id}" style="color:var(--coral);">✕</button>
       </div>
     </div>`;
 }

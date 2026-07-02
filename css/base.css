@@ -1,9 +1,9 @@
 /* base.css — reset mínimo y estilos globales del documento. */
 *{box-sizing:border-box; -webkit-tap-highlight-color:transparent;}
-html,body{margin:0; padding:0; height:100%; background:var(--ink);}
+html,body{margin:0; padding:0; height:100%; background:var(--bg);}
 body{
   font-family:var(--font-body);
-  color:var(--ink);
+  color:var(--text);
   overscroll-behavior:none;
 }
 button{font-family:inherit; cursor:pointer; border:none; background:none;}
