@@ -1,0 +1,19 @@
+/* tokens.css — paleta, tipografía y radios. Única fuente de verdad visual. */
+:root{
+  --ink:#12261E;
+  --ink-soft:#4A5C52;
+  --paper:#EDF0EA;
+  --paper-card:#FFFFFF;
+  --line:#D8DED4;
+  --jade:#2F6F4F;
+  --jade-soft:#E4EEE7;
+  --clay:#C1502E;
+  --clay-soft:#F6E4DD;
+  --brass:#B08D2B;
+  --brass-soft:#F2ECDA;
+  --radius:16px;
+  --radius-sm:10px;
+  --font-display:'Fraunces', serif;
+  --font-body:'Inter', sans-serif;
+  --font-mono:'IBM Plex Mono', monospace;
+}
