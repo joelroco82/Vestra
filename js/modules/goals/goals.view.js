@@ -56,7 +56,7 @@ export function goalsListView(goals){
       <div class="section-title">Metas y ahorros</div>
       ${goals.length
         ? goals.map(goalCard).join('')
-        : `<div class="card empty"><div class="empty-mark">🎯</div>Aún no tienes metas de ahorro</div>`}
+        : `<div class="card empty"><div class="empty-mark">⌖</div>Aún no tienes metas de ahorro</div>`}
       <div style="margin-top:16px;">
         <button class="btn" id="new-goal-btn">+ Nueva meta</button>
       </div>
