@@ -112,3 +112,6 @@
 .backup-row{ display:flex; align-items:flex-start; gap:12px; }
 .backup-row .row-icon{ margin-top:2px; }
 .backup-row .row-sub{ line-height:1.4; margin-top:2px; }
+
+/* Deudas y tarjetas (debts module) — reutiliza estilos de goal-card */
+.debt-card{ margin-bottom:12px; }

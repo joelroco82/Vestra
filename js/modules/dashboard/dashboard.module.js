@@ -13,9 +13,11 @@ import { AccountsStore } from '../accounts/accounts.store.js';
 import { TransactionsStore } from '../transactions/transactions.store.js';
 import { BudgetsStore } from '../budgets/budgets.store.js';
 import { GoalsStore } from '../goals/goals.store.js';
+import { DebtsStore } from '../debts/debts.store.js';
 import { accountChip } from '../accounts/accounts.view.js';
 import { transactionRow } from '../transactions/transactions.view.js';
 import { goalPreviewCard } from '../goals/goals.view.js';
+import { debtPreviewCard } from '../debts/debts.view.js';
 
 let charts = {};
 
@@ -57,6 +59,7 @@ export default {
     const recent = TransactionsStore.all().slice(0, 5);
     const catEntries = Object.entries(TransactionsStore.expenseByCategory(monthYear)).sort((a, b) => b[1] - a[1]);
     const topGoals = GoalsStore.all().slice(0, 2);
+    const topDebts = DebtsStore.all().slice(0, 2);
 
     const node = el(`
       <div>
@@ -76,6 +79,9 @@ export default {
 
         ${topGoals.length ? `<div class="section-title">Tus metas</div>
         ${topGoals.map(goalPreviewCard).join('')}` : ''}
+
+        ${topDebts.length ? `<div class="section-title">Tus deudas</div>
+        ${topDebts.map(debtPreviewCard).join('')}` : ''}
 
         ${catEntries.length ? `<div class="section-title">Gastos por categoría</div>
         <div class="chart-card"><canvas id="chart-cat" height="200"></canvas></div>` : ''}

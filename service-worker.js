@@ -1,4 +1,4 @@
-const CACHE = 'mis-finanzas-v7';
+const CACHE = 'mis-finanzas-v8';
 const ASSETS = [
   './',
   './index.html',
@@ -36,6 +36,10 @@ const ASSETS = [
   './js/modules/goals/goals.store.js',
   './js/modules/goals/goals.view.js',
   './js/modules/goals/goals.module.js',
+  './js/modules/debts/debts.constants.js',
+  './js/modules/debts/debts.store.js',
+  './js/modules/debts/debts.view.js',
+  './js/modules/debts/debts.module.js',
   './js/modules/backup/backup.view.js',
   './js/modules/backup/backup.module.js',
   './js/modules/quickadd/quickadd.module.js',

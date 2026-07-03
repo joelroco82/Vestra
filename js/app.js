@@ -20,10 +20,11 @@ import accountsModule from './modules/accounts/accounts.module.js';
 import transactionsModule from './modules/transactions/transactions.module.js';
 import budgetsModule from './modules/budgets/budgets.module.js';
 import goalsModule from './modules/goals/goals.module.js';
+import debtsModule from './modules/debts/debts.module.js';
 import backupModule from './modules/backup/backup.module.js';
 import quickaddModule from './modules/quickadd/quickadd.module.js';
 
-const modules = [dashboardModule, accountsModule, transactionsModule, budgetsModule, goalsModule, backupModule, quickaddModule];
+const modules = [dashboardModule, accountsModule, transactionsModule, budgetsModule, goalsModule, debtsModule, backupModule, quickaddModule];
 modules.forEach(registerModule);
 
 document.addEventListener('DOMContentLoaded', () => {
