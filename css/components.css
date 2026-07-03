@@ -107,3 +107,8 @@
 .goal-meta{ font-size:12px; color:var(--text-soft); margin-top:8px; }
 .goal-actions{ display:flex; align-items:center; gap:8px; margin-top:12px; }
 .goal-actions .btn{ flex:1; }
+
+/* Copia de seguridad (backup module) */
+.backup-row{ display:flex; align-items:flex-start; gap:12px; }
+.backup-row .row-icon{ margin-top:2px; }
+.backup-row .row-sub{ line-height:1.4; margin-top:2px; }

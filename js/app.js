@@ -20,9 +20,10 @@ import accountsModule from './modules/accounts/accounts.module.js';
 import transactionsModule from './modules/transactions/transactions.module.js';
 import budgetsModule from './modules/budgets/budgets.module.js';
 import goalsModule from './modules/goals/goals.module.js';
+import backupModule from './modules/backup/backup.module.js';
 import quickaddModule from './modules/quickadd/quickadd.module.js';
 
-const modules = [dashboardModule, accountsModule, transactionsModule, budgetsModule, goalsModule, quickaddModule];
+const modules = [dashboardModule, accountsModule, transactionsModule, budgetsModule, goalsModule, backupModule, quickaddModule];
 modules.forEach(registerModule);
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -38,6 +39,9 @@ document.addEventListener('DOMContentLoaded', () => {
   router.renderNav();
   applyChartTheme();
   mountLock(() => router.go('home'));
+
+  document.getElementById('settings-btn').innerHTML = icon('settings', 17);
+  document.getElementById('settings-btn').addEventListener('click', () => router.go('backup'));
 
   document.getElementById('lock-btn').innerHTML = icon('lock', 17);
   document.getElementById('lock-btn').addEventListener('click', lockAgain);

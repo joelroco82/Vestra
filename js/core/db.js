@@ -70,3 +70,34 @@ export function createCollection(key){
     }
   };
 }
+
+/**
+ * Respaldo genérico de TODOS los datos de la app. Vive aquí (no en un
+ * módulo de dominio) para que cualquier módulo nuevo que use createKV/
+ * createCollection quede incluido automáticamente, sin tener que
+ * actualizar el módulo de respaldo cada vez que agreguemos uno.
+ * El PIN nunca se incluye: un archivo de respaldo no debe ser una
+ * credencial, y restaurarlo no debe poder desbloquear otro dispositivo.
+ */
+const EXCLUDED_FROM_BACKUP = ['security.pin'];
+
+export function exportAllData(){
+  const data = {};
+  for(let i = 0; i < localStorage.length; i++){
+    const fullKey = localStorage.key(i);
+    if(!fullKey || !fullKey.startsWith(NAMESPACE)) continue;
+    const shortKey = fullKey.slice(NAMESPACE.length);
+    if(EXCLUDED_FROM_BACKUP.includes(shortKey)) continue;
+    try{ data[shortKey] = JSON.parse(localStorage.getItem(fullKey)); }
+    catch(e){ /* clave corrupta, se omite */ }
+  }
+  return data;
+}
+
+export function importAllData(data){
+  if(!data || typeof data !== 'object') throw new Error('Archivo de respaldo inválido');
+  Object.entries(data).forEach(([shortKey, value]) => {
+    if(EXCLUDED_FROM_BACKUP.includes(shortKey)) return;
+    write(shortKey, value);
+  });
+}
