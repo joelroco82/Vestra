@@ -12,6 +12,7 @@ import { createRouter } from './core/router.js';
 import { showToast } from './core/toast.js';
 import { el } from './core/dom.js';
 import { applyChartTheme } from './core/theme.js';
+import { icon } from './core/icons.js';
 import { mountLock, lockAgain } from './modules/security/security.module.js';
 
 import dashboardModule from './modules/dashboard/dashboard.module.js';
@@ -38,6 +39,7 @@ document.addEventListener('DOMContentLoaded', () => {
   applyChartTheme();
   mountLock(() => router.go('home'));
 
+  document.getElementById('lock-btn').innerHTML = icon('lock', 17);
   document.getElementById('lock-btn').addEventListener('click', lockAgain);
 
   if('serviceWorker' in navigator){

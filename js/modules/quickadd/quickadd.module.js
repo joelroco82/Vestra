@@ -6,6 +6,7 @@
  * automáticamente, sin editar este archivo.
  */
 import { el } from '../../core/dom.js';
+import { icon } from '../../core/icons.js';
 import { getQuickActions } from '../../core/registry.js';
 
 export default {
@@ -18,7 +19,7 @@ export default {
         <div class="add-menu">
           ${actions.map(a => `
             <button data-module="${a.moduleId}" data-form="${a.formId}">
-              <div class="row-icon ${a.iconClass || ''}">${a.icon}</div> ${a.label}
+              <div class="row-icon ${a.iconClass || ''}">${icon(a.icon, 18)}</div> ${a.label}
             </button>`).join('')}
         </div>
       </div>`);

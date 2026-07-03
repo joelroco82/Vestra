@@ -41,7 +41,7 @@
 .row-amount.neg{ color:var(--coral); }
 
 .empty{ text-align:center; padding:40px 20px; color:var(--text-soft); }
-.empty .empty-mark{ font-family:var(--font-display); font-size:32px; color:var(--border); margin-bottom:8px;}
+.empty .empty-mark{ display:flex; justify-content:center; color:var(--border); margin-bottom:10px;}
 
 /* Budget bars */
 .budget-item{ margin-bottom:16px; }
@@ -94,7 +94,7 @@
 .toast.show{ opacity:1; transform:translateX(-50%) translateY(0); }
 
 .header-back{ display:flex; align-items:center; gap:10px; margin-bottom:16px; }
-.header-back button{ font-size:18px; color:var(--text-soft); }
+.header-back button{ display:inline-flex; color:var(--text-soft); }
 .header-back h2{ font-family:var(--font-display); font-size:19px; font-weight:600; margin:0; color:var(--text);}
 
 /* Metas y ahorros (goals module) */

@@ -8,6 +8,7 @@
 import { el } from '../../core/dom.js';
 import { formatCOP, currentMonthKey } from '../../core/format.js';
 import { THEME } from '../../core/theme.js';
+import { icon } from '../../core/icons.js';
 import { AccountsStore } from '../accounts/accounts.store.js';
 import { TransactionsStore } from '../transactions/transactions.store.js';
 import { BudgetsStore } from '../budgets/budgets.store.js';
@@ -38,7 +39,7 @@ function ringSVG(pct, color){
 
 export default {
   id: 'home',
-  nav: { label: 'Inicio', icon: '◎', order: 1 },
+  nav: { label: 'Inicio', icon: 'home', order: 1 },
 
   render(){
     destroyCharts();
@@ -68,7 +69,7 @@ export default {
         <div class="section-title">Tus cuentas <span class="muted" style="font-weight:400;font-size:12px;">${accounts.length}</span></div>
         ${accounts.length
           ? `<div class="accounts-scroll">${accounts.map(accountChip).join('')}</div>`
-          : `<div class="card empty"><div class="empty-mark">▤</div>Aún no tienes cuentas.<br><span class="muted">Créala desde el botón +</span></div>`}
+          : `<div class="card empty"><div class="empty-mark">${icon('wallet', 28)}</div>Aún no tienes cuentas.<br><span class="muted">Créala desde el botón +</span></div>`}
 
         <div class="section-title">Este mes</div>
         <div class="chart-card"><canvas id="chart-flow" height="140"></canvas></div>

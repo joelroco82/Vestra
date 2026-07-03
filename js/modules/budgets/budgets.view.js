@@ -2,6 +2,7 @@
  * modules/budgets/budgets.view.js
  */
 import { formatCOP, monthLabel } from '../../core/format.js';
+import { icon } from '../../core/icons.js';
 import { EXPENSE_CATEGORIES } from '../transactions/transactions.constants.js';
 
 export function budgetItem(b){
@@ -19,7 +20,7 @@ export function budgetView(monthYear, progress){
     <div>
       <div class="section-title">Presupuesto · ${monthLabel(monthYear)}</div>
       <div class="card">
-        ${progress.length ? progress.map(budgetItem).join('') : `<div class="empty"><div class="empty-mark">◔</div>No has definido presupuestos este mes</div>`}
+        ${progress.length ? progress.map(budgetItem).join('') : `<div class="empty"><div class="empty-mark">${icon('pie-chart', 30)}</div>No has definido presupuestos este mes</div>`}
       </div>
       <div class="section-title">Definir / editar presupuesto</div>
       <div class="card">

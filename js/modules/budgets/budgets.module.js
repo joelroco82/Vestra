@@ -8,7 +8,7 @@ import { budgetView } from './budgets.view.js';
 
 export default {
   id: 'budget',
-  nav: { label: 'Presup.', icon: '◔', order: 4 },
+  nav: { label: 'Presup.', icon: 'pie-chart', order: 4 },
   render(ctx){
     const monthYear = currentMonthKey();
     const node = el(budgetView(monthYear, BudgetsStore.progressForMonth(monthYear)));

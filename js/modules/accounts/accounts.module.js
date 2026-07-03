@@ -49,9 +49,9 @@ function renderForm(ctx){
 
 export default {
   id: 'accounts',
-  nav: { label: 'Cuentas', icon: '▤', order: 2 },
+  nav: { label: 'Cuentas', icon: 'wallet', order: 2 },
   quickActions: [
-    { id: 'new-account', label: 'Nueva cuenta', icon: '▤', iconClass: '', formId: 'form' }
+    { id: 'new-account', label: 'Nueva cuenta', icon: 'wallet', iconClass: '', formId: 'form' }
   ],
   render(ctx, params){
     return params?.form ? renderForm(ctx) : renderList(ctx);

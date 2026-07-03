@@ -15,11 +15,12 @@ export const EXPENSE_CATEGORIES = {
   'Otros': ['Otros gastos']
 };
 
+/** Nombres de íconos (core/icons.js), no emoji — mantiene la identidad visual de VESTRA. */
 export const CATEGORY_ICONS = {
-  'Salario': '💼', 'Honorarios': '📄', 'Ventas': '🛍️', 'Dividendos': '📈',
-  'Rendimientos': '💹', 'Regalos': '🎁', 'Otros ingresos': '✨',
-  'Mercado': '🛒', 'Restaurante': '🍽️', 'Café': '☕', 'Domicilios': '🛵',
-  'Gasolina': '⛽', 'Peajes': '🛣️', 'Uber': '🚗', 'Bus': '🚌',
-  'Arriendo': '🏠', 'Hipoteca': '🏦', 'Agua': '💧', 'Luz': '💡', 'Internet': '📶',
-  'Salud': '🩺', 'Entretenimiento': '🎬', 'Educación': '📚', 'Otros gastos': '🧾'
+  'Salario': 'briefcase', 'Honorarios': 'file-text', 'Ventas': 'shopping-bag', 'Dividendos': 'trending-up',
+  'Rendimientos': 'bar-chart-3', 'Regalos': 'gift', 'Otros ingresos': 'sparkles',
+  'Mercado': 'shopping-cart', 'Restaurante': 'utensils', 'Café': 'coffee', 'Domicilios': 'bike',
+  'Gasolina': 'fuel', 'Peajes': 'milestone', 'Uber': 'car', 'Bus': 'bus',
+  'Arriendo': 'home', 'Hipoteca': 'landmark', 'Agua': 'droplet', 'Luz': 'zap', 'Internet': 'wifi',
+  'Salud': 'heart-pulse', 'Entretenimiento': 'clapperboard', 'Educación': 'graduation-cap', 'Otros gastos': 'receipt'
 };

@@ -118,11 +118,11 @@ function renderTransferForm(ctx){
 
 export default {
   id: 'movements',
-  nav: { label: 'Movim.', icon: '↕', order: 3 },
+  nav: { label: 'Movim.', icon: 'arrow-left-right', order: 3 },
   quickActions: [
-    { id: 'new-income', label: 'Ingreso', icon: '↓', iconClass: '', formId: 'income' },
-    { id: 'new-expense', label: 'Gasto', icon: '↑', iconClass: 'expense', formId: 'expense' },
-    { id: 'new-transfer', label: 'Transferencia', icon: '⇄', iconClass: 'transfer', formId: 'transfer' }
+    { id: 'new-income', label: 'Ingreso', icon: 'arrow-down-left', iconClass: '', formId: 'income' },
+    { id: 'new-expense', label: 'Gasto', icon: 'arrow-up-right', iconClass: 'expense', formId: 'expense' },
+    { id: 'new-transfer', label: 'Transferencia', icon: 'arrow-left-right', iconClass: 'transfer', formId: 'transfer' }
   ],
   render(ctx, params){
     if(params?.form === 'income') return renderIncomeForm(ctx);

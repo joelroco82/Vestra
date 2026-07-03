@@ -84,9 +84,9 @@ function renderContributionForm(ctx, goalId){
 
 export default {
   id: 'goals',
-  nav: { label: 'Metas', icon: '⌖', order: 5 },
+  nav: { label: 'Metas', icon: 'target', order: 5 },
   quickActions: [
-    { id: 'new-goal', label: 'Nueva meta de ahorro', icon: '⌖', iconClass: '', formId: 'goal' }
+    { id: 'new-goal', label: 'Nueva meta de ahorro', icon: 'target', iconClass: '', formId: 'goal' }
   ],
   render(ctx, params){
     if(params?.form === 'goal') return renderGoalForm(ctx);

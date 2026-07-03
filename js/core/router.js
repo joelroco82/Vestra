@@ -6,6 +6,7 @@
  *   { id, nav?, quickActions?, render(ctx, params), onEnter?(ctx, params), onLeave?(ctx) }
  */
 import { getModule, getNavModules } from './registry.js';
+import { icon } from './icons.js';
 
 export function createRouter({ viewEl, bottomNavEl, ctx }){
   let current = null;
@@ -26,7 +27,7 @@ export function createRouter({ viewEl, bottomNavEl, ctx }){
       const btn = document.createElement('button');
       btn.className = 'nav-btn';
       btn.dataset.view = mod.id;
-      btn.innerHTML = `<span class="nav-ico">${mod.nav.icon}</span><span>${mod.nav.label}</span>`;
+      btn.innerHTML = `<span class="nav-ico">${icon(mod.nav.icon, 19)}</span><span>${mod.nav.label}</span>`;
       btn.addEventListener('click', () => go(mod.id));
       return btn;
     };
@@ -35,7 +36,7 @@ export function createRouter({ viewEl, bottomNavEl, ctx }){
 
     const fab = document.createElement('button');
     fab.className = 'nav-btn nav-fab';
-    fab.innerHTML = '<span class="nav-ico">+</span>';
+    fab.innerHTML = `<span class="nav-ico">${icon('plus', 24)}</span>`;
     fab.addEventListener('click', () => go('quickadd'));
     bottomNavEl.appendChild(fab);
 

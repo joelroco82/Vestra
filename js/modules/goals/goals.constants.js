@@ -2,11 +2,11 @@
  * modules/goals/goals.constants.js
  */
 export const GOAL_TYPES = {
-  car:        { label: 'Carro',        icon: '🚗' },
-  house:      { label: 'Casa',         icon: '🏠' },
-  travel:     { label: 'Viaje',        icon: '✈️' },
-  emergency:  { label: 'Emergencia',   icon: '🚨' },
-  education:  { label: 'Educación',    icon: '🎓' },
-  tech:       { label: 'Tecnología',   icon: '💻' },
-  other:      { label: 'Otro',         icon: '🎯' }
+  car:        { label: 'Carro',        icon: 'car' },
+  house:      { label: 'Casa',         icon: 'home' },
+  travel:     { label: 'Viaje',        icon: 'plane' },
+  emergency:  { label: 'Emergencia',   icon: 'shield-alert' },
+  education:  { label: 'Educación',    icon: 'graduation-cap' },
+  tech:       { label: 'Tecnología',   icon: 'laptop' },
+  other:      { label: 'Otro',         icon: 'target' }
 };
