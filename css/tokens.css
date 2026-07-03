@@ -1,22 +1,23 @@
-/* tokens.css — paleta, tipografía y radios. Única fuente de verdad visual. */
+/* tokens.css — paleta, tipografía y radios. Única fuente de verdad visual.
+   Colores tomados directamente del brand board de VESTRA. */
 :root{
-  --bg:#0B1220;
-  --bg-elevated:#131C30;
-  --bg-elevated-2:#1B2540;
-  --border:#232F47;
-  --text:#F3F5F9;
-  --text-soft:#8B98B0;
+  --bg:#081C2A;
+  --bg-elevated:#0F2739;
+  --bg-elevated-2:#15304A;
+  --border:#1E3B52;
+  --text:#F5F7FA;
+  --text-soft:#93A5B8;
 
-  --mint:#00D9A3;
-  --mint-soft:rgba(0,217,163,.14);
-  --cyan:#22D3EE;
-  --cyan-soft:rgba(34,211,238,.14);
-  --purple:#7C5CFC;
-  --purple-soft:rgba(124,92,252,.14);
-  --coral:#FF6B5B;
-  --coral-soft:rgba(255,107,91,.14);
-  --amber:#FBBF24;
-  --amber-soft:rgba(251,191,36,.14);
+  --mint:#00C896;
+  --mint-soft:rgba(0,200,150,.14);
+  --cyan:#38BDF8;
+  --cyan-soft:rgba(56,189,248,.14);
+  --purple:#8B5CF6;
+  --purple-soft:rgba(139,92,246,.14);
+  --coral:#FF5C5C;
+  --coral-soft:rgba(255,92,92,.14);
+  --amber:#FFB84D;
+  --amber-soft:rgba(255,184,77,.14);
 
   --gradient-primary:linear-gradient(135deg, var(--mint), var(--cyan));
 

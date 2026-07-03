@@ -5,18 +5,18 @@
  * Si cambia la paleta, se actualiza aquí Y en tokens.css.
  */
 export const THEME = {
-  bg: '#0B1220',
-  bgElevated: '#131C30',
-  bgElevated2: '#1B2540',
-  border: '#232F47',
-  text: '#F3F5F9',
-  textSoft: '#8B98B0',
-  mint: '#00D9A3',
-  cyan: '#22D3EE',
-  purple: '#7C5CFC',
-  coral: '#FF6B5B',
-  amber: '#FBBF24',
-  chartPalette: ['#22D3EE', '#FF6B5B', '#FBBF24', '#00D9A3', '#7C5CFC', '#8B98B0']
+  bg: '#081C2A',
+  bgElevated: '#0F2739',
+  bgElevated2: '#15304A',
+  border: '#1E3B52',
+  text: '#F5F7FA',
+  textSoft: '#93A5B8',
+  mint: '#00C896',
+  cyan: '#38BDF8',
+  purple: '#8B5CF6',
+  coral: '#FF5C5C',
+  amber: '#FFB84D',
+  chartPalette: ['#38BDF8', '#FF5C5C', '#FFB84D', '#00C896', '#8B5CF6', '#93A5B8']
 };
 
 /** Configura los valores por defecto de Chart.js una sola vez, al arrancar la app. */

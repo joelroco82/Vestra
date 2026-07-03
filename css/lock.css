@@ -8,7 +8,7 @@
 .lock-mark{
   font-family:var(--font-display); font-size:30px; font-weight:700;
   width:64px; height:64px; margin:0 auto 18px; border-radius:20px;
-  background:var(--gradient-primary); color:#0B1220;
+  background:var(--gradient-primary); color:#081C2A;
   display:flex; align-items:center; justify-content:center;
   box-shadow:0 8px 24px rgba(0,217,163,.25);
 }
@@ -28,6 +28,15 @@
   display:flex; align-items:center; justify-content:center;
   border:1px solid var(--border);
 }
-.pin-pad button:active{ background:var(--mint); color:#0B1220; border-color:var(--mint); }
+.pin-pad button:active{ background:var(--mint); color:#081C2A; border-color:var(--mint); }
 .pin-pad button.ghost{ background:none; border:none; color:var(--text-soft); font-family:var(--font-body); font-size:12px; }
 .lock-error{ color:var(--coral); font-size:13px; height:18px; margin-top:20px; }
+
+/* Identidad de marca VESTRA */
+.lock-wordmark{
+  font-family:var(--font-display); font-size:26px; font-weight:700; letter-spacing:.12em;
+  color:var(--text); margin:0 0 6px;
+}
+.lock-tagline{
+  color:var(--mint); font-size:13px; font-weight:500; margin:0 0 26px;
+}

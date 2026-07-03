@@ -11,6 +11,8 @@ const state = { buffer: '', mode: 'enter', firstPin: null, onUnlock: null };
 function renderHead(){
   const title = document.getElementById('lock-title');
   const sub = document.getElementById('lock-sub');
+  const tagline = document.getElementById('lock-tagline');
+  if(tagline) tagline.classList.toggle('hidden', state.mode === 'enter');
   if(state.mode === 'create'){
     title.textContent = 'Crea tu PIN';
     sub.textContent = '4 dígitos para proteger tus finanzas';

@@ -29,7 +29,7 @@ function ringSVG(pct, color){
   const offset = c - (Math.min(p, 100) / 100) * c;
   return `
     <svg width="130" height="130" viewBox="0 0 130 130">
-      <circle cx="65" cy="65" r="${r}" fill="none" stroke="#1B2540" stroke-width="12"/>
+      <circle cx="65" cy="65" r="${r}" fill="none" stroke="#15304A" stroke-width="12"/>
       <circle cx="65" cy="65" r="${r}" fill="none" stroke="${color}" stroke-width="12"
         stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${offset}"
         transform="rotate(-90 65 65)" style="transition:stroke-dashoffset .4s ease"/>

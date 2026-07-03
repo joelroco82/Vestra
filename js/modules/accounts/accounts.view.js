@@ -8,7 +8,7 @@ import { formatCOP } from '../../core/format.js';
 import { ACCOUNT_TYPES } from './accounts.constants.js';
 
 export function accountChip(account){
-  const color = ACCOUNT_TYPES[account.type]?.color || '#00D9A3';
+  const color = ACCOUNT_TYPES[account.type]?.color || '#00C896';
   return `
     <div class="account-chip">
       <div class="acc-name"><span style="color:${color};">${ACCOUNT_TYPES[account.type]?.icon || ''}</span> ${account.name}</div>
@@ -17,7 +17,7 @@ export function accountChip(account){
 }
 
 export function accountListRow(account){
-  const color = ACCOUNT_TYPES[account.type]?.color || '#00D9A3';
+  const color = ACCOUNT_TYPES[account.type]?.color || '#00C896';
   return `
     <div class="list-row">
       <div class="row-icon" style="background:${color}26;color:${color};">${ACCOUNT_TYPES[account.type]?.icon || '▤'}</div>
